@@ -1,5 +1,5 @@
 # Third-party file, unmodified. Source: github.com/aJoshiG/isl-recognition@fe5f45e, MIT licence
-# (see ai/saved_models/include262/LICENSE). Not written by the SIGNOVA project.
+# (see ai/saved_models/include262/LICENSE). Not written by the IsharaMozhi AI project.
 """Turn a raw landmark clip into model input: ``x [N, F]`` features plus a ``mask [N]``.
 
 Pipeline (training augmentation, when used, goes between steps 3 and 4):

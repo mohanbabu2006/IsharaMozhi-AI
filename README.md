@@ -1,14 +1,16 @@
-# SIGNOVA
+# IsharaMozhi AI
+
+கைகளால் பேசுவோம். दिल से समझेंगे।
 
 Indian Sign Language (ISL) ↔ text/speech research prototype: a React + FastAPI web app that recognises **isolated ISL signs** from a webcam, builds a cautious sentence, speaks it, and shows recorded signs for a small verified vocabulary in the other direction.
 
-> **Read this first.** SIGNOVA is not an ISL translator. ISL grammar and facial expressions are not understood; signs are recognised one at a time; the reverse direction covers 9 greeting signs only; nothing has been validated by fluent ISL users. See [docs/limitations.md](docs/limitations.md).
+> **Read this first.** IsharaMozhi AI is not an ISL translator. ISL grammar and facial expressions are not understood; signs are recognised one at a time; the reverse direction covers 9 greeting signs only; nothing has been validated by fluent ISL users. See [docs/limitations.md](docs/limitations.md).
 
 ## What is real, what is borrowed, what is missing
 
 | Component | Status |
 |---|---|
-| 262-sign recogniser (Transformer, ONNX) | **Third-party pretrained model** by aJoshiG (MIT), trained on INCLUDE + Google ASL data. Used unmodified. SIGNOVA did **not** re-train or re-evaluate it (INCLUDE videos were not reachable from the build environment). Author-reported unseen-signer accuracy ≈ 79.5%. |
+| 262-sign recogniser (Transformer, ONNX) | **Third-party pretrained model** by aJoshiG (MIT), trained on INCLUDE + Google ASL data. Used unmodified. IsharaMozhi AI did **not** re-train or re-evaluate it (INCLUDE videos were not reachable from the build environment). Author-reported unseen-signer accuracy ≈ 79.5%. |
 | 9-greeting recogniser (TCN, ONNX) | **Trained by this project** on 190 real INCLUDE clips, compared with BiGRU, Transformer and logistic regression, leave-one-signer-out over 6 signers: TCN **95.8%** (see [docs/results.md](docs/results.md)). |
 | Continuous recognition | Sliding window + rejection + 3-window smoothing + de-duplication + pause detection. Verified end-to-end on real clips (pipeline test, not an accuracy measurement). |
 | Sentence building | Rule-based, never adds a sign, flags uncertainty. No language model is used (nothing here would make one safe; see docs). |
