@@ -48,7 +48,7 @@ export default function SpeechToSign() {
               Let your voice become signs
             </h2>
             <p className="mt-2 text-sm text-slate-400">
-              Speak naturally in your preferred language and SIGNOVA will
+              Speak naturally in your preferred language and IsharaMozhi AI will
               find matching recorded signs.
             </p>
           </div>
@@ -208,7 +208,7 @@ export default function SpeechToSign() {
             </span>{" "}
             Speech recognition uses your browser's built-in service.
             Chrome and Edge may send audio to their respective service
-            providers. SIGNOVA itself does not receive or store your raw
+            providers. IsharaMozhi AI itself does not receive or store your raw
             microphone audio.
           </p>
         </div>

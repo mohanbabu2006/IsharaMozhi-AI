@@ -75,7 +75,7 @@ export function useRecognition(onSign: (s: SignEvent) => void, onPause: () => vo
       const proto = location.protocol === "https:" ? "wss" : "ws";
       const sock = new WebSocket(`${proto}://${location.host}/ws/recognize`);
       ws.current = sock;
-      await new Promise<void>((res, rej) => { sock.onopen = () => res(); sock.onerror = () => rej(new Error("Cannot reach the SIGNOVA server.")); });
+      await new Promise<void>((res, rej) => { sock.onopen = () => res(); sock.onerror = () => rej(new Error("Cannot reach the IsharaMozhi AI server.")); });
       sock.onclose = () => { if (running.current) { setError("Connection to the server was lost."); stop(); } };
       sock.onmessage = (e) => {
         const m = JSON.parse(e.data);

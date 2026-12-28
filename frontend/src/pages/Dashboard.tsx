@@ -71,12 +71,12 @@ export default function Dashboard() {
 
           <h1 className="text-3xl font-bold tracking-tight text-white sm:text-5xl">
             {me ? `Welcome back, ${me.username}` : "Welcome to"}{" "}
-            <span className="text-gradient">SIGNOVA</span>
+            <span className="text-gradient">IsharaMozhi AI</span>
           </h1>
 
           <p className="mt-4 max-w-xl text-sm leading-7 text-slate-400 sm:text-base">
             Breaking communication barriers through artificial intelligence.
-            Experience accessible sign language communication with SIGNOVA.
+            Experience accessible sign language communication with IsharaMozhi AI.
           </p>
 
           <Link
@@ -100,7 +100,7 @@ export default function Dashboard() {
               System overview
             </p>
             <h2 className="mt-1 text-xl font-bold text-white">
-              SIGNOVA at a glance
+              IsharaMozhi AI at a glance
             </h2>
           </div>
         </div>
@@ -159,7 +159,7 @@ export default function Dashboard() {
       <section>
         <div className="mb-5">
           <p className="text-xs font-semibold uppercase tracking-widest text-purple-400">
-            Explore SIGNOVA
+            Explore IsharaMozhi AI
           </p>
           <h2 className="mt-1 text-xl font-bold text-white">
             Communication tools

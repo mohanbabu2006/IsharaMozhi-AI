@@ -1,4 +1,4 @@
-﻿import { Link } from "react-router-dom";
+import { Link } from "react-router-dom";
 
 const features = [
   {
@@ -49,7 +49,7 @@ export default function Landing() {
           </h1>
 
           <p className="mt-6 max-w-2xl text-base leading-8 text-slate-300 sm:text-lg">
-            SIGNOVA explores two-way communication between Indian Sign
+            IsharaMozhi AI explores two-way communication between Indian Sign
             Language signers and non-signers using AI-powered sign recognition,
             speech and text interfaces.
           </p>
@@ -94,13 +94,13 @@ export default function Landing() {
       {/* Introduction */}
       <section className="mx-auto max-w-3xl text-center">
         <p className="text-xs font-semibold uppercase tracking-[0.22em] text-cyan-400">
-          What is SIGNOVA?
+          What is IsharaMozhi AI?
         </p>
         <h2 className="mt-3 text-2xl font-bold text-white sm:text-3xl">
           Exploring a more connected world
         </h2>
         <p className="mt-4 leading-8 text-slate-400">
-          Communication should be accessible to everyone. SIGNOVA is a
+          Communication should be accessible to everyone. IsharaMozhi AI is a
           research prototype that demonstrates how computer vision and
           machine learning can support selected Indian Sign Language
           communication tasks.
@@ -114,7 +114,7 @@ export default function Landing() {
             Core capabilities
           </p>
           <h2 className="mt-2 text-2xl font-bold text-white">
-            Explore what SIGNOVA can do
+            Explore what IsharaMozhi AI can do
           </h2>
         </div>
 
@@ -189,7 +189,7 @@ export default function Landing() {
             <p className="mt-3 text-sm leading-7 text-slate-300">
               Indian Sign Language is a complete language with grammar
               expressed through facial expressions and body movements.
-              SIGNOVA currently recognises individual signs, not complete
+              IsharaMozhi AI currently recognises individual signs, not complete
               ISL sentences, and does not interpret facial grammar. It has
               not been validated for everyday communication with fluent
               signers. Do not rely on it for medical, legal or emergency
@@ -209,7 +209,7 @@ export default function Landing() {
       {/* Final CTA */}
       <section className="rounded-3xl border border-cyan-400/20 bg-gradient-to-r from-cyan-500/10 via-blue-500/10 to-violet-500/10 px-6 py-10 text-center sm:px-10">
         <h2 className="text-2xl font-bold text-white sm:text-3xl">
-          Experience SIGNOVA
+          Experience IsharaMozhi AI
         </h2>
         <p className="mx-auto mt-3 max-w-xl text-sm leading-7 text-slate-400">
           Explore the live recognition experience and discover how AI can

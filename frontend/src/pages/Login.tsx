@@ -1,4 +1,4 @@
-﻿import { useState } from "react";
+import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { ErrorBox, Spinner } from "../components/ui";
 import { useAuth } from "../hooks/useAuth";
@@ -38,7 +38,7 @@ export default function Login() {
         </div>
 
         <h1 className="mt-5 text-3xl font-bold tracking-tight text-white">
-          Welcome to <span className="text-gradient">SIGNOVA</span>
+          Welcome to <span className="text-gradient">IsharaMozhi AI</span>
         </h1>
 
         <p className="mt-2 text-sm text-slate-400">
@@ -61,7 +61,7 @@ export default function Login() {
 
           <p className="mt-2 text-sm text-slate-400">
             {register
-              ? "Enter your details to create your SIGNOVA account."
+              ? "Enter your details to create your IsharaMozhi AI account."
               : "Enter your credentials to access your account."}
           </p>
         </div>
@@ -172,7 +172,7 @@ export default function Login() {
           and maintain personal sign adjustments.
         </p>
         <p className="mt-4 text-xs font-medium tracking-widest text-slate-600">
-          SIGNOVA - COMMUNICATION WITHOUT BARRIERS
+          IsharaMozhi AI - COMMUNICATION WITHOUT BARRIERS
         </p>
       </div>
     </div>

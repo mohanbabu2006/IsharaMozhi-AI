@@ -27,7 +27,7 @@ export default function TextToSign() {
     <div className="space-y-6">
       <PageTitle
         title="Text to Sign"
-        sub="Convert written words into sign language using SIGNOVA's verified sign recordings."
+        sub="Convert written words into sign language using IsharaMozhi AI's verified sign recordings."
       />
 
       {/* Introduction */}

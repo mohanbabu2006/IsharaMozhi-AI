@@ -1,4 +1,4 @@
-﻿import { useEffect, useState } from "react";
+import { useEffect, useState } from "react";
 import { ErrorBox, Notice, PageTitle, Spinner } from "../components/ui";
 import { api } from "../services/api";
 import type { ModelInfo as MI } from "../types";
@@ -34,7 +34,7 @@ export default function ModelInfo() {
     <div className="space-y-7">
       <PageTitle
         title="AI Models & Evaluation"
-        sub="Explore SIGNOVA's recognition models and their measured performance."
+        sub="Explore IsharaMozhi AI's recognition models and their measured performance."
       />
 
       <ErrorBox>{err}</ErrorBox>
@@ -49,7 +49,7 @@ export default function ModelInfo() {
           </p>
           <h2 className="mt-1 text-xl font-bold text-white">Recognition models</h2>
           <p className="mt-1 text-sm text-slate-400">
-            Technical information about the models currently configured in SIGNOVA.
+            Technical information about the models currently configured in IsharaMozhi AI.
           </p>
         </div>
 
@@ -99,7 +99,7 @@ export default function ModelInfo() {
 
       {/* External model warning */}
       <Notice tone="warn">
-        The 262-sign model was trained by another author. SIGNOVA could not reproduce
+        The 262-sign model was trained by another author. IsharaMozhi AI could not reproduce
         its evaluation because the full dataset was not reachable. Its reported
         figures come from the author's README: approximately 79.5% top-1 accuracy
         on unseen signers using the same recipe, and 97% on the official split,

@@ -144,7 +144,7 @@ export default function History() {
           </h3>
 
           <p className="mx-auto mt-2 max-w-md text-sm text-slate-400">
-            Your saved translations will appear here when you use SIGNOVA.
+            Your saved translations will appear here when you use IsharaMozhi AI.
             Start by translating some signs.
           </p>
 

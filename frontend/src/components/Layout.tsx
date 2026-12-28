@@ -9,7 +9,7 @@ const links = [
   { to: "/history", label: "History", icon: "◷" },
   { to: "/model", label: "AI Models", icon: "◇" },
   { to: "/settings", label: "Settings", icon: "⚙" },
-  { to: "/about", label: "About SIGNOVA", icon: "ⓘ" },
+  { to: "/about", label: "About IsharaMozhi AI", icon: "ⓘ" },
 ];
 
 export default function Layout() {
@@ -37,7 +37,7 @@ export default function Layout() {
 
           <div>
             <h1 className="text-xl font-bold tracking-wide text-gradient">
-              SIGNOVA
+              IsharaMozhi AI
             </h1>
             <p className="text-xs text-muted-foreground">
               AI Sign Language Platform
@@ -99,7 +99,7 @@ export default function Layout() {
                   {me.username}
                 </p>
                 <p className="text-xs text-muted-foreground">
-                  SIGNOVA User
+                  IsharaMozhi AI User
                 </p>
               </div>
 

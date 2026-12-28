@@ -24,7 +24,7 @@ async function call<T>(method: string, path: string, body?: unknown): Promise<T>
   try {
     res = await fetch(path, { method, headers, body: body === undefined ? undefined : JSON.stringify(body) });
   } catch {
-    throw new ApiError(0, "Cannot reach the SIGNOVA server. Is the backend running?");
+    throw new ApiError(0, "Cannot reach the IsharaMozhi AI server. Is the backend running?");
   }
   if (res.status === 204) return undefined as T;
   const data = await res.json().catch(() => ({}));

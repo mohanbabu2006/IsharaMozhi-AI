@@ -1,4 +1,4 @@
-﻿import { useEffect, useState } from "react";
+import { useEffect, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { ErrorBox, Notice, PageTitle } from "../components/ui";
 import { useAuth } from "../hooks/useAuth";
@@ -20,7 +20,7 @@ export default function Settings() {
   if (!me) {
     return (
       <div className="mx-auto max-w-3xl space-y-6">
-        <PageTitle title="Settings" sub="Manage your SIGNOVA preferences and privacy." />
+        <PageTitle title="Settings" sub="Manage your IsharaMozhi AI preferences and privacy." />
         <div className="card text-center">
           <p className="text-slate-300">Sign in to manage your account settings.</p>
           <Link className="btn-primary mt-5 inline-flex" to="/login">Sign in</Link>
@@ -93,7 +93,7 @@ export default function Settings() {
         <div>
           <div className="mb-2 text-xs font-semibold uppercase tracking-widest text-violet-400">Privacy controls</div>
           <h2 className="text-xl font-bold text-white">Your consent preferences</h2>
-          <p className="mt-1 text-sm text-slate-400">You control which personal features SIGNOVA can store and use.</p>
+          <p className="mt-1 text-sm text-slate-400">You control which personal features IsharaMozhi AI can store and use.</p>
         </div>
 
         <label className="flex cursor-pointer gap-4 rounded-xl border border-white/10 bg-white/[0.03] p-4 transition hover:bg-white/[0.06]">
@@ -131,7 +131,7 @@ export default function Settings() {
         <div>
           <div className="mb-2 text-xs font-semibold uppercase tracking-widest text-emerald-400">Personal learning</div>
           <h2 className="text-xl font-bold text-white">Your taught signs</h2>
-          <p className="mt-1 text-sm text-slate-400">Manage the sign examples you have taught SIGNOVA.</p>
+          <p className="mt-1 text-sm text-slate-400">Manage the sign examples you have taught IsharaMozhi AI.</p>
         </div>
 
         {profiles.length === 0 ? (
@@ -224,7 +224,7 @@ export default function Settings() {
       </section>
 
       <p className="pb-4 text-center text-xs text-slate-500">
-        Your privacy matters. Review the <Link to="/about" className="text-cyan-400 hover:underline">SIGNOVA privacy information</Link>.
+        Your privacy matters. Review the <Link to="/about" className="text-cyan-400 hover:underline">IsharaMozhi AI privacy information</Link>.
       </p>
     </div>
   );

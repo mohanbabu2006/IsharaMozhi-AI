@@ -1,4 +1,4 @@
-﻿import { PageTitle } from "../components/ui";
+import { PageTitle } from "../components/ui";
 
 const sections = [
   {
@@ -20,10 +20,10 @@ const sections = [
     color: "text-amber-400",
     border: "border-amber-400/20",
     items: [
-      "SIGNOVA is not a complete Indian Sign Language translator. ISL grammar, facial expressions, classifiers and spatial grammar are not understood.",
+      "IsharaMozhi AI is not a complete Indian Sign Language translator. ISL grammar, facial expressions, classifiers and spatial grammar are not understood.",
       "Signs are recognised individually. There is no sentence-level ISL training dataset or sentence recognition model.",
       "Accuracy on unseen signers is substantially lower than on known signers (about 79% on 262 signs in the model author's own tests).",
-      "Do not use SIGNOVA for medical, legal or emergency situations.",
+      "Do not use IsharaMozhi AI for medical, legal or emergency situations.",
       "Reverse translation currently supports only 9 greetings. Unsupported text is reported rather than invented.",
       "The system has not been validated by fluent ISL users. Training signers are students from one school in Chennai, recorded in one setting.",
       "Hindi and Marathi output is available only for fixed greeting phrases.",
@@ -49,7 +49,7 @@ const sections = [
     border: "border-violet-400/20",
     items: [
       "Camera video is processed in your browser. The server receives landmark numbers only, keeps them in memory for about 2 seconds and does not store them.",
-      "Landmarks still describe body movement and can be sensitive. They are sent unencrypted if SIGNOVA runs over plain HTTP on a network.",
+      "Landmarks still describe body movement and can be sensitive. They are sent unencrypted if IsharaMozhi AI runs over plain HTTP on a network.",
       "Browser speech recognition may send audio to the browser vendor. Text-to-speech runs on your device.",
       "The first camera start downloads the MediaPipe model from Google's servers."
     ]
@@ -60,7 +60,7 @@ export default function About() {
   return (
     <div className="mx-auto max-w-5xl space-y-8">
       <PageTitle
-        title="About SIGNOVA"
+        title="About IsharaMozhi AI"
         sub="Understanding the technology, research, capabilities and limitations behind our Indian Sign Language communication prototype."
       />
 
@@ -74,7 +74,7 @@ export default function About() {
             Communication without barriers.
           </h2>
           <p className="mt-4 max-w-2xl text-sm leading-7 text-slate-300 sm:text-base">
-            SIGNOVA is a research prototype exploring how artificial
+            IsharaMozhi AI is a research prototype exploring how artificial
             intelligence and computer vision can support communication
             using Indian Sign Language. It combines live sign recognition,
             speech input and sign animation in one application.
@@ -122,7 +122,7 @@ export default function About() {
 
       <section className="rounded-2xl border border-white/10 bg-slate-900/60 p-6 text-center">
         <p className="text-sm font-semibold tracking-widest text-cyan-300">
-          SIGNOVA
+          IsharaMozhi AI
         </p>
         <p className="mt-2 text-sm text-slate-400">
           An ongoing research prototype built to explore accessible
